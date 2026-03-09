@@ -6,3 +6,4 @@
 
     from {{ source('jaffle_shop', 'customers') }} 
     -- dbt-tutorial.jaffle_shop.customers
+    --  test
